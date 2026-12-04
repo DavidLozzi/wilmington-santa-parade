@@ -3,12 +3,12 @@ import './index.css';
 
 const entries = [
   { label: 'Start Route', icon: GreenFlag },
-  { label: '8:00 AM', color: '#81459B' },
-  { label: '10:00 AM', color: '#4DB949' },
-  { label: '10:45 AM', color: '#395CAC' },
-  { label: '12:30 PM', color: '#D2C322' },
-  { label: '1:15 PM', color: '#F46D25' },
-  { label: '2:00 PM', color: '#E91E25' },
+  { label: '8:30 AM', color: '#81459B' },
+  { label: '10:30 AM', color: '#4DB949' },
+  { label: '11:20 AM', color: '#395CAC' },
+  { label: '1:00 PM', color: '#D2C322' },
+  { label: '1:45 PM', color: '#F46D25' },
+  { label: '2:45 PM', color: '#E91E25' },
 ];
 
 const RouteLegend = ({ className = '' }) => {

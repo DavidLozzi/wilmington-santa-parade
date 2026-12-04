@@ -256,12 +256,12 @@ const Map = () => {
         zoomControl: true
       });
 
-      drawRoute(r0900,'#81459B',map.current, '8:00 am', 10)
-      drawRoute(r1030,'#4DB949',map.current, '10:00 am', 8)
-      drawRoute(r1115,'#395CAC',map.current, '10:45 am', 6)
-      drawRoute(r1255,'#D2C322',map.current, '12:30 pm', 4)
-      drawRoute(r1340,'#F46D25',map.current, '1:15 pm', 2)
-      drawRoute(r1430,'#E91E25',map.current, '2:00 pm')
+      drawRoute(r0900,'#81459B',map.current, '8:30 am', 10)
+      drawRoute(r1030,'#4DB949',map.current, '10:30 am', 8)
+      drawRoute(r1115,'#395CAC',map.current, '11:20 am', 6)
+      drawRoute(r1255,'#D2C322',map.current, '1:00 pm', 4)
+      drawRoute(r1340,'#F46D25',map.current, '1:45 pm', 2)
+      drawRoute(r1430,'#E91E25',map.current, '2:45 pm')
 
       mapListeners.current = ['idle', 'dragend', 'zoom_changed'].map(eventName =>
         map.current.addListener(eventName, checkSantaVisibility)

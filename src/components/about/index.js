@@ -29,8 +29,8 @@ const About = () => {
 
     return <div id="about">
         <h1>The Wilmington Santa Parade</h1>
-        <p><strong>Sunday, December 7th: </strong>The Santa Parade tours much of Wilmington, MA starting at 8:00 AM.
-            Use this site to track the current location of Santa on December 7th.</p>
+        <p><strong>Sunday, December 6th: </strong>The Santa Parade tours much of Wilmington, MA starting at 8:30 AM.
+            Use this site to track the current location of Santa on December 6th.</p>
         <p><strong>Santa's Routes</strong> <RouteLegend className="about-legend" /> weave like tinsel throughout Wilmington. Even Santa needs a break every once in a while.
         His route is broken into 6 parts, color-code here. These times are estimates. The  <img src={GreenFlag} alt="Green flag start icon" style={{width: '20px'}} /> indicates the start of the route.</p>
         <p><strong>Please donate!</strong> <Link to="/donate">Learn more here</Link></p>
